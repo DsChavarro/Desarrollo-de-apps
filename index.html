@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de compras</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    #contador {
+      text-align: center;
+      font-weight: bold;
+      color: #555;
+    }
+    .formulario {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    #inputProducto {
+      flex: 1;
+      padding: 8px;
+    }
+    button {
+      cursor: pointer;
+    }
+    ul#listaCompras {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+      cursor: pointer;
+    }
+    .comprado {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .btn-eliminar {
+      background: none;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Lista de compras</h1>
+  <p id="contador">0 productos</p>
+
+  <div class="formulario">
+    <input type="text" id="inputProducto" placeholder="Agregar producto">
+    <button id="btnAgregar">Agregar</button>
+  </div>
+
+  <ul id="listaCompras"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
